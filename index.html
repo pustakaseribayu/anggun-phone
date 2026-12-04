@@ -210,6 +210,7 @@ button:focus-visible{outline:2px solid #7A86C8; outline-offset:2px; border-radiu
 .viewer .img.has{aspect-ratio:auto; height:70%}
 .viewer .img.has img{object-fit:contain; background:#000}
 .wall-img{position:absolute; inset:0; z-index:3; background:#000}
+.wall-img::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.34) 0%, rgba(0,0,0,.08) 38%, rgba(0,0,0,0) 60%, rgba(0,0,0,.22) 100%)}
 .bubble.pic{position:relative; width:210px; height:260px; padding:0; overflow:hidden; background:var(--bubble); display:block}
 .bubble.pic .missing{position:absolute; inset:0; display:grid; place-items:center; font-size:30px; opacity:.4}
 .bubble.pic img{z-index:1}
@@ -717,7 +718,7 @@ const OWNER = "anggun";
 const PASSCODE = "0164";
 const PASSCODE_HINT = "Hint: the night Bayu wrote about me.";
 const STORY_TODAY = "2026-07-06";   // the phone's "today" (year-month-day): sets the lock screen date and Calendar
-const WALLPAPER = "";   // e.g. "pics/wallpaper.jpg"  (leave empty for the book-spine wallpaper)
+const WALLPAPER = "https://images.pexels.com/photos/5497989/pexels-photo-5497989.jpeg?auto=compress&cs=tinysrgb&w=1170&h=2532&fit=crop";   // e.g. "pics/wallpaper.jpg"  (leave empty for the book-spine wallpaper)
 
 // Contacts. "hidden": true = appears in chats but not in the Contacts list
 const PEOPLE = {
@@ -1460,6 +1461,11 @@ const MUSIC = {
    "title": "Sempurna",
    "artist": "Insomniacks",
    "youtube": "https://www.youtube.com/watch?v=zfT60dky4oo"
+  },
+  {
+   "title": "A Thousand Years",
+   "artist": "Christina Perri",
+   "youtube": "https://www.youtube.com/watch?v=rtOvBOTyX00"
   },
   {
    "title": "Rahmatun Lil Alameen",
