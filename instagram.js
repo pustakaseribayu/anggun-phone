@@ -20,28 +20,28 @@ PSB_IG("anggun", {
   user: {
     "handle": "anggun.omar",
     "name": "Anggun",
-    "pic": "",
+    "pic": "https://images.pexels.com/photos/38188624/pexels-photo-38188624.jpeg?auto=compress&cs=tinysrgb&w=400",
     "pic_idea": "Gambar bunga / gambar aesthetic perempuan dari Pinterest",
     "bio": "Guru mengaji 📖\nKelas dewasa: Isnin & Rabu, selepas isyak 🌙\nDM untuk daftar kelas atau email di anggun64@psbbmail.com",
     "followers": 1284,
     "following": 211,
     "highlights": [   // the circles under the bio
       {"title": "Kelas Mengaji", "cover": "", "frames": [
-        {"text": "Hari pertama kelas dewasa, semua orang bermula dengan Alif", "img": "", "idea": "Gambar Quran / Iqra’"},
-        {"text": "Penuh ❤️", "img": "", "idea": "Gambar budak-budak / gambar selipar"},
+        {"text": "Hari pertama kelas dewasa, semua orang bermula dengan Alif", "img": "https://images.pexels.com/photos/15271820/pexels-photo-15271820.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar Quran / Iqra’"},
+        {"text": "Penuh ❤️", "img": "https://images.pexels.com/photos/18676193/pexels-photo-18676193.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar budak-budak / gambar selipar"},
       ]},
       {"title": "Masak", "cover": "", "frames": [
-        {"text": "", "img": "", "idea": "Gambar nasi / sesuatu yang sedap"},
-        {"text": "Kenduri abang. Resipi arwah tok", "img": "", "idea": "Gambar rendang"},
-        {"text": "", "img": "", "idea": "Gambar masakan-masakan Anggun"},
+        {"text": "", "img": "https://images.pexels.com/photos/8366741/pexels-photo-8366741.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar nasi / sesuatu yang sedap"},
+        {"text": "Kenduri abang. Resipi arwah tok", "img": "https://images.pexels.com/photos/39378356/pexels-photo-39378356.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar rendang"},
+        {"text": "", "img": "https://images.pexels.com/photos/27023349/pexels-photo-27023349.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar masakan-masakan Anggun"},
       ]},
       {"title": "❤️", "cover": "", "frames": [
-        {"text": "", "img": "", "idea": "Gambar vibe budak berenam"},
-        {"text": "Harun masak, dia juga hantar", "img": "", "idea": "Gambar makanan"},
-        {"text": "Tahniah Nuha!", "img": "", "idea": "Gambar medal / sesuatu sukan"},
-        {"text": "", "img": "", "idea": "Gambar bulan di langit"},
-        {"text": "", "img": "", "idea": "Gambar langit / laut warna merah-merah"},
-        {"text": "", "img": "", "idea": "Gambar bunga yang Jebat bagi"},
+        {"text": "", "img": "https://images.pexels.com/photos/31494982/pexels-photo-31494982.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar vibe budak berenam"},
+        {"text": "Harun masak, dia juga hantar", "img": "https://images.pexels.com/photos/9567078/pexels-photo-9567078.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar makanan"},
+        {"text": "Tahniah Nuha!", "img": "https://images.pexels.com/photos/35709291/pexels-photo-35709291.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar medal / sesuatu sukan"},
+        {"text": "", "img": "https://images.pexels.com/photos/7828546/pexels-photo-7828546.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar bulan di langit"},
+        {"text": "", "img": "https://images.pexels.com/photos/29401714/pexels-photo-29401714.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar langit / laut warna merah-merah"},
+        {"text": "", "img": "https://images.pexels.com/photos/38042962/pexels-photo-38042962.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar bunga yang Jebat bagi"},
       ]},
     ]
   },
@@ -49,13 +49,13 @@ PSB_IG("anggun", {
   // ---------- STORIES (the ring around the profile picture) ----------
   stories: [
     {"text": "Kelas dewasa minggu ni: Isnin & Rabu lepas isyak", "time": "5h"},
-    {"text": "Ada yang hantar", "img": "", "idea": "Gambar bunga / buah", "time": "2h"},
+    {"text": "Ada yang hantar", "img": "https://images.pexels.com/photos/15819131/pexels-photo-15819131.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar bunga / buah", "time": "2h"},
   ],
 
   // ---------- POSTS (newest first) ----------
   posts: [
     {
-      "img": "",   "idea": "Gambar pokok bunga kasturi",
+      "img": "https://images.pexels.com/photos/17896077/pexels-photo-17896077.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar pokok bunga kasturi",
       "caption": "Makin mekar. Suka dengan bau bunga ni 🥰",
       "time": "2 days ago",
       "likes": ["atul"], "extra": 135,
@@ -69,7 +69,7 @@ PSB_IG("anggun", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar rendang (dalam kawah)",
+      "img": "https://images.pexels.com/photos/15131170/pexels-photo-15131170.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar rendang (dalam kawah)",
       "caption": "Merewang untuk kenduri Abang Ngah. Ditugaskan untuk masak rendang ikut resipi arwah tok.",
       "time": "1 week ago",
       "likes": ["nuha"], "extra": 200,
@@ -80,7 +80,7 @@ PSB_IG("anggun", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar kelas mengaji",
+      "img": "https://images.pexels.com/photos/39701530/pexels-photo-39701530.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar kelas mengaji",
       "caption": "30 orang daftar, 30 orang juga yang hadir. Alhamdulillah. Setiap huruf ada ceritanya.",
       "time": "3 weeks ago",
       "likes": ["jebat"], "extra": 175,
